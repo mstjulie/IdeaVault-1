@@ -4,7 +4,7 @@ import Ideas from "@/components/Ideas";
 export default function Home() {
   return (
     <div>
-    <Banner></Banner>
+   <Banner></Banner>
     <Ideas></Ideas>
     </div>
   );

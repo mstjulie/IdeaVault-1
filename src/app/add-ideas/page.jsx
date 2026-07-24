@@ -1,11 +1,11 @@
 import React from 'react';
 
-const AddIdeas = () => {
+const addIdeas = () => {
     return (
         <div>
-            
+            MyInteraction
         </div>
     );
 };
 
-export default AddIdeas;
+export default addIdeas;

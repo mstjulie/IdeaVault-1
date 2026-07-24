@@ -3,7 +3,7 @@ import React from 'react';
 const MyIdeas = () => {
     return (
         <div>
-            My Ideas
+            My ideas
         </div>
     );
 };
