@@ -78,7 +78,7 @@ IdeaVault is a full-stack MERN application that allows users to share innovative
 ## 💡 Add Idea Page
 
 <p align="center">
-<img src="./screenshots/add-idea.png" width="100%">
+<img src="Screenshot 2026-07-30 155021.png" width="100%">
 </p>
 
 ---
