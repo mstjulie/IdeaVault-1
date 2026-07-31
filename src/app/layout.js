@@ -2,8 +2,7 @@
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import Banner from "@/components/Banner";
-import Ideas from "@/components/Ideas";
+
 import { Outfit } from "next/font/google";
 
 
@@ -33,7 +32,7 @@ export default function RootLayout({ children }) {
       data-theme="light"
       className={`${OutfitFont.className} h-full antialiased`}
     >
-      <body className="bg-[#FFF8F0] container mx-auto">
+      <body className=" container mx-auto">
        
           <Navbar></Navbar>
           {children}
